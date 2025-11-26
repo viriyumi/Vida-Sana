@@ -1,0 +1,259 @@
+<html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Farmacia "Vida Sana"</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f5fff5;
+        color: #2d4d2d;
+    }
+
+    header {
+        background-color: #2ecc71;
+        color: white;
+        text-align: center;
+        padding: 25px;
+    }
+    header img {
+            width: 120px;
+            margin-bottom: 15px;
+        }
+
+    nav {
+        background-color: #27ae60;
+        padding: 10px;
+    }
+
+    nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        gap: 20px;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    .product-card {
+        width: 250px;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        padding: 15px;
+        margin: 15px;
+        display: inline-block;
+        vertical-align: top;
+        text-align: center;
+    }
+
+    .product-card img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .oculto {
+        display: none;
+    }
+</style>
+
+<script>
+    function mostrar(seccion) {
+        document.querySelectorAll(".pagina").forEach(p => p.style.display = "none");
+        document.getElementById(seccion).style.display = "block";
+        window.scrollTo(0,0);
+    }
+</script>
+
+</head>
+<body>
+
+<header class="fade">
+        <img src="https://cdn-icons-png.flaticon.com/512/2966/2966327.png" alt="Logo Farmacia Vida Sana">
+        <h1>Farmacia Vida Sana</h1>
+        <p>Cuidamos tu bienestar con atención profesional y humana</p>
+    </header>
+<nav>
+    <ul>
+        <li><a href="#" onclick="mostrar('inicio')">Página principal</a></li>
+        <li><a href="#" onclick="mostrar('quienes')">¿Quiénes somos?</a></li>
+        <li><a href="#" onclick="mostrar('hacemos')">¿Qué hacemos?</a></li>
+        <li><a href="#" onclick="mostrar('productos')">Productos</a></li>
+        <li><a href="#" onclick="mostrar('contactanos')">Contactanos</a></li>
+    </ul>
+</nav>
+
+<!-- ========== SECCIÓN INICIO ========== -->
+<div id="inicio" class="pagina container">
+    <h2>Bienvenidos a Farmacia Vida Sana</h2>
+    <p>Ofrecemos atención confiable, medicamentos de calidad, productos de bienestar y orientación personalizada.</p>
+    <img src="https://img.freepik.com/fotos-premium/profesional-farmacia-haciendo-examen-instalacion-almacenamiento-industria-salud-e-ia-generativa_28914-18493.jpg" alt="Farmacia Vida Sana" width = 500px>
+</div>
+
+<!-- ========== SECCIÓN QUIÉNES SOMOS ========== -->
+<div id="quienes" class="pagina container oculto">
+    <h2>¿Quiénes somos?</h2>
+    <p>En Farmacia Vida Sana somos una empresa comprometida con el bienestar integral de las familias de nuestra comunidad. Desde nuestros inicios, 
+	hemos trabajado con dedicación para ofrecer un servicio cercano, confiable y profesional. Nos enfocamos en brindar atención personalizada, escuchando las necesidades 
+	de cada cliente y guiándolo hacia las mejores soluciones para su salud. Creemos firmemente en la importancia del cuidado preventivo, la orientación clara y el acceso 
+	a productos de calidad.</p>
+	
+	<p>Nuestro equipo está conformado por personal capacitado y siempre dispuesto a ayudar, porque entendemos que la salud es un aspecto fundamental en la vida de todas las personas. 	Por ello, trabajamos cada día para ser una farmacia de confianza, donde puedas sentirte seguro, acompañado y atendido con amabilidad.</p>
+    <img src="https://www.farmaciaintegral.com/wp-content/uploads/iStock-659965216.jpg" alt="Farmacia Vida Sana" width = 500px>
+</div>
+
+<!-- ========== SECCIÓN QUÉ HACEMOS ========== -->
+<div id="hacemos" class="pagina container oculto">
+    <h2>¿Qué hacemos?</h2>
+    <p>Ofrecemos:</p>
+        <p>* Medicamentos</p>
+        <P>* Suplementos</P>
+        <p>* Productos de higiene</p>
+        <P>* Orientación farmacéutica</P>
+        <P>y un servicio amable y rápido para cada cliente.</p>
+	<img src="https://mybayutcdn.bayut.com/mybayut/wp-content/uploads/Pharmacies-in-Dubai-A-02-07.jpg" alt="Atención en farmacia" width = 500px>
+</div>
+
+<!-- ========== SECCIÓN PRODUCTOS (SUBMENÚ) ========== -->
+<div id="productos" class="pagina container oculto">
+    <h2>Productos</h2>
+
+    <nav>
+        <ul>
+            <li><a href="#" onclick="mostrar('medicamentos')">Medicamentos</a></li>
+            <li><a href="#" onclick="mostrar('vitaminas')">Vitaminas</a></li>
+            <li><a href="#" onclick="mostrar('dermocos')">Dermocosmética</a></li>
+            <li><a href="#" onclick="mostrar('auxilios')">Primeros Auxilios</a></li>
+        </ul>
+    </nav>
+
+    <p>Selecciona una categoría para ver más.</p>
+</div>
+
+<!-- ========== MEDICAMENTOS ========== -->
+<div id="medicamentos" class="pagina container oculto">
+    <h2>Medicamentos</h2>
+
+    <div class="product-card">
+        <img src="https://farmatina.com/wp-content/uploads/2025/01/Paracetamol-500mg-x-10Tab-Blister.jpg"  />
+        <h3>Paracetamol 500mg</h3>
+        <p>Precio: $75</p>
+    </div>
+
+    <div class="product-card">
+        <img src="https://th.bing.com/th/id/OPHS.EtUfaMalr5oslQ474C474?w=248&h=248&c=17&o=5&dpr=1.1&pid=21.1" />
+        <h3>Ibuprofeno 400mg</h3>
+        <p>Precio: $80</p>
+    </div>
+
+    <div class="product-card">
+        <img src="https://th.bing.com/th/id/OPHS.kTxW04ZW0FkQTg474C474?w=300&h=300&o=5&dpr=1.1&pid=21.1" />
+        <h3>Amoxicilina 500mg</h3>
+        <p>Precio: $30</p>
+    </div>
+
+    <div class="product-card">
+        <img src="https://th.bing.com/th/id/OPHS.1r7320E5uDkoTA474C474?w=248&h=248&c=17&o=5&dpr=1.1&pid=21.1" />
+        <h3>Loratadina</h3>
+        <p>Precio: $28</p>
+    </div>
+</div>
+
+<!-- ========== VITAMINAS ========== -->
+<div id="vitaminas" class="pagina container oculto">
+    <h2>Vitaminas</h2>
+
+    <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/61mxjTGgMOL._AC_SL1500_.jpg" />
+        <h3>Vitamina C</h3>
+        <p>Precio: $311</p>
+    </div>
+
+    <div class="product-card">
+        <img src="https://th.bing.com/th/id/OPHS.1dIgXrq7G7ErHw474C474?w=248&h=248&o=5&dpr=1.1&pid=21.1" />
+        <h3>Vitamina D3</h3>
+        <p>Precio: $240</p>
+    </div>
+
+    <div class="product-card">
+        <img src="https://th.bing.com/th/id/OPHS.lQpRu2oLhat2jQ474C474?w=300&h=300&o=5&dpr=1.1&pid=21.1" />
+        <h3>Complejo B</h3>
+        <p>Precio: $395</p>
+    </div>
+</div>
+
+<!-- ========== DERMOCOSMÉTICA ========== -->
+<div id="dermocos" class="pagina container oculto">
+    <h2>Dermocosmética</h2>
+
+    <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/51gyJvxGRmL._AC_SL1000_.jpg" />
+        <h3>Gel limpiador</h3>
+        <p>Precio: $450</p>
+    </div>
+
+    <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/41ro4qH0zFL._AC_SY450_.jpg" />
+        <h3>Protector solar</h3>
+        <p>Precio: $423</p>
+    </div>
+
+    <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/51-eOXst+iL._AC_SY450_.jpg" />
+        <h3>Crema hidratante</h3>
+        <p>Precio: $270</p>
+    </div>
+</div>
+
+<!-- ========== PRIMEROS AUXILIOS ========== -->
+<div id="auxilios" class="pagina container oculto">
+    <h2>Primeros Auxilios</h2>
+
+    <div class="product-card">
+        <img src="https://th.bing.com/th?id=OPHS.mdqtb9j%2f38XurA474C474&w=200&h=220&c=17&dpr=1.1&pid=21.1" />
+        <h3>Vendas elásticas</h3>
+        <p>Precio: $1,122</p>
+    </div>
+
+    <div class="product-card">
+        <img src="https://th.bing.com/th?id=OPHS.Gjo%2b5wjGY6cfrg474C474&w=300&h=300&o=5&dpr=1.1&pid=21.1" />
+        <h3>Agua oxigenada</h3>
+        <p>Precio: $18</p>
+    </div>
+
+    <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/71l6xEFAY8L._AC_SX425_.jpg" />
+        <h3>Gasas estériles</h3>
+        <p>Precio: $180</p>
+    </div>
+</div>
+<div id="contactanos" class="pagina container oculto">
+    <h2>Contactanos</h2>
+    <p>¿Necesitas información o deseas realizar un pedido? ¡Estamos para ayudarte!</p>
+    <p><strong>Teléfono:</strong> 722-756-9565</p>
+    <p><strong>Correo:</strong> contacto@farmaciavidasana.com</p>
+    <img src="https://mutualmedica.org.ar/wp-content/uploads/2020/04/farmacia.png" alt="Contacto Farmacia Vida Sana">
+</div>
+
+<script>
+    /* Cuando se abre la página, se muestra Inicio */
+    mostrar("inicio");
+</script>
+
+</body>
+</html>
